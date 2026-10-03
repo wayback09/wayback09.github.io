@@ -4,6 +4,10 @@ on:
   push:
     branches: ["main"]
   workflow_dispatch:
+  schedule:
+    # Daily refresh so new Modrinth projects show up automatically.
+    # (Static export bakes the list in at build time.)
+    - cron: "0 6 * * *"
 
 permissions:
   contents: read
