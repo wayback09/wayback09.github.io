@@ -46,6 +46,7 @@
 }
 
 :root {
+  --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
   --background: #06060a;
   --foreground: #f2f0ff;
   --card: #101019;
@@ -142,12 +143,17 @@
     color: #06060a;
   }
 
-  button:not(:disabled), [role="button"]:not(:disabled) {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
     cursor: pointer;
   }
 
   html {
     @apply font-mono;
+  }
+
+  a:focus-visible {
+    @apply rounded-sm outline-2 outline-offset-4 outline-ring;
   }
 }
 
@@ -190,4 +196,22 @@
     var(--tv-red) 80%,
     var(--tv-red) 100%
   );
+}
+
+.tv-panel {
+  background:
+    linear-gradient(135deg, rgba(0, 206, 255, 0.055), transparent 45%),
+    radial-gradient(circle at 82% 18%, rgba(255, 0, 249, 0.08), transparent 24%);
+  border: 1px solid rgba(0, 206, 255, 0.12);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
 }
