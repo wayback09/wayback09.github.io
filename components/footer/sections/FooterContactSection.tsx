@@ -7,8 +7,8 @@ import Link from "next/link"
 
 const Contacts = [
   {
-    label: "wayback145b@gmail.com",
-    href: "mailto:wayback145b@gmail.com",
+    label: "hello@wayback09.xyz",
+    href: "mailto:hello@wayback09.xyz",
     icon: <Mail className="h-auto w-4.5 text-foreground" />,
   },
   {
