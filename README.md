@@ -1,21 +1,30 @@
-# Next.js template
+# Wayback09 — Portfolio
 
-This is a Next.js template with shadcn/ui.
+Personal portfolio site for Wayback09 (full-stack and systems developer):
+Minecraft launcher/plugins/mods, a Discord bot, and desktop editors built
+with Go, Java, Rust, and JavaScript.
 
-## Adding components
+## Run locally
 
-To add components to your app, run the following command:
+No build step — it's a plain static site. Either open `index.html` directly,
+or serve it locally:
 
-```bash
-npx shadcn@latest add button
+```sh
+python3 -m http.server 8000
+# then visit http://localhost:8000
 ```
 
-This will place the ui components in the `components` directory.
+## Deploy (GitHub Pages)
 
-## Using components
+Pushing to `main` publishes it via GitHub Pages:
+<https://wayback09.xyz/>
 
-To use the components in your app, import them as follows:
+## Structure
 
-```tsx
-import { Button } from "@/components/ui/button";
-```
+- `index.html` — the page (static markup, no JavaScript required)
+- `css/styles.css` — all site styles
+- `favicon.svg` — site icon
+
+This site replaces the previous Next.js portfolio that lived in this repo
+(`wayback09.github.io`); that version is preserved in git history and can
+be restored from the commit before "Replace site with static portfolio".
