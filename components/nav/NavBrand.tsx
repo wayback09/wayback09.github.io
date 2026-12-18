@@ -4,7 +4,11 @@ import Link from "next/link"
 
 const NavBrand = () => (
   <div className="content-center border-r px-4 text-xl">
-    <Link href="/" className="group flex items-center gap-2 lg:w-36.25">
+    <Link
+      href="/"
+      aria-label="wayback home"
+      className="group flex items-center gap-2 lg:w-36.25"
+    >
       <Image
         src={LOGO}
         alt="wayback logo"
