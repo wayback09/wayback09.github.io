@@ -1505,3 +1505,71 @@ to{height:var(--radix-accordion-content-height)}}
 .wb-affiliate--enzonic .wb-affiliate-cta:hover{
   box-shadow:0 16px 34px -14px rgba(178,255,0,.55);
 }
+
+/* --------------------------------------------------------------------------
+   Hero pixel-art portrait (wayback.jpeg converted to colored half-block text)
+   -------------------------------------------------------------------------- */
+.wb-hero-visual{
+  justify-self:center;
+  align-self:center;
+  padding:1rem 1.05rem;
+  border:1px solid #2b3435;
+  background:
+    radial-gradient(80% 58% at 50% 30%, rgba(143,211,189,.10) 0%, transparent 72%),
+    #0d1213;
+  box-shadow:0 28px 70px -38px rgba(0,0,0,.9);
+}
+@media (min-width:1024px){
+  .wb-hero-grid{grid-template-columns:72px minmax(0,1fr) auto;}
+  .wb-hero-visual{justify-self:end;}
+}
+.wb-pixel-art{
+  margin:0;
+  padding:0;
+  font-family:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  font-size:clamp(6.5px,1.6vw,9px);
+  font-weight:400;
+  line-height:1;
+  letter-spacing:0;
+  white-space:pre;
+  color:#8fd3bd;
+  background:transparent;
+  user-select:none;
+  -webkit-user-select:none;
+  font-variant-ligatures:none;
+  text-rendering:geometricPrecision;
+}
+.wb-pxt-a{color:#04050a}
+.wb-pxt-b{color:#121419}
+.wb-pxt-c{color:#1a1d26}
+.wb-pxt-d{color:#2f3545}
+.wb-pxt-e{color:#292929}
+.wb-pxt-f{color:#575958}
+.wb-pxt-g{color:#ffffff}
+.wb-pxt-h{color:#fdef29}
+.wb-pxt-i{color:#20f1f3}
+.wb-pxt-j{color:#49fc2c}
+.wb-pxt-k{color:#ff1ddf}
+.wb-pxt-l{color:#ff1d4a}
+.wb-pxt-m{color:#1f2fe8}
+.wb-pxt-n{color:#643c6b}
+.wb-pxt-o{color:#842a6d}
+.wb-pxt-p{color:#2f35a5}
+.wb-pxt-q{color:#c0c0bc}
+.wb-pxb-a{background-color:#04050a}
+.wb-pxb-b{background-color:#121419}
+.wb-pxb-c{background-color:#1a1d26}
+.wb-pxb-d{background-color:#2f3545}
+.wb-pxb-e{background-color:#292929}
+.wb-pxb-f{background-color:#575958}
+.wb-pxb-g{background-color:#ffffff}
+.wb-pxb-h{background-color:#fdef29}
+.wb-pxb-i{background-color:#20f1f3}
+.wb-pxb-j{background-color:#49fc2c}
+.wb-pxb-k{background-color:#ff1ddf}
+.wb-pxb-l{background-color:#ff1d4a}
+.wb-pxb-m{background-color:#1f2fe8}
+.wb-pxb-n{background-color:#643c6b}
+.wb-pxb-o{background-color:#842a6d}
+.wb-pxb-p{background-color:#2f35a5}
+.wb-pxb-q{background-color:#c0c0bc}

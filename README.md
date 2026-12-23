@@ -24,6 +24,8 @@ Pushing to `main` publishes it via GitHub Pages:
 - `index.html` — the page (static markup, no JavaScript required)
 - `css/styles.css` — all site styles
 - `favicon.svg` — site icon
+- `wayback.jpeg` — source artwork for the hero portrait (converted to colored
+  half-block text inside `index.html`; the JPEG itself is not loaded by the page)
 
 ## Affiliate links
 
