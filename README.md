@@ -27,9 +27,11 @@ Pushing to `main` publishes it via GitHub Pages:
 
 ## Affiliate links
 
-- The Contact section includes a NamesLink affiliate card linking to
-  <https://tolt.link/wayback> (`rel="sponsored noopener noreferrer"`, disclosed
-  on-page). Styled with NamesLink's brand palette in `css/styles.css`.
+The Contact section includes two disclosed affiliate cards, both using
+`rel="sponsored noopener noreferrer"`:
+
+- **NamesLink** — <https://tolt.link/wayback>, styled with NamesLink's brand palette.
+- **Enzonic** — <https://enzonic.com/r/CQ3WBGRL>, styled with Enzonic's lime-on-dark palette.
 
 This site replaces the previous Next.js portfolio that lived in this repo
 (`wayback09.github.io`); that version is preserved in git history and can
