@@ -1341,31 +1341,35 @@ to{height:var(--radix-accordion-content-height)}}
      bright #d9ff38, warm voids #110e0a / #0c0e09, gold #facc15.
    -------------------------------------------------------------------------- */
 .wb-affiliate{
-  --wb-card-border:rgba(105,64,255,.55);
-  --wb-card-bg:
-    radial-gradient(70% 150% at 100% 0%, rgba(74,218,103,.12) 0%, transparent 58%),
-    radial-gradient(75% 160% at 0% 100%, rgba(105,64,255,.32) 0%, transparent 65%),
-    linear-gradient(135deg,#150a41 0%,#0f1115 56%,#0d0d0e 100%);
-  --wb-card-stripe:linear-gradient(90deg,#d2adfe 8%,#8669ff 45%,#4ada67 82%);
-  --wb-card-eyebrow:#bcabfc;
-  --wb-card-dot:linear-gradient(135deg,#d2adfe,#8669ff 50%,#4ada67);
-  --wb-card-dot-shadow:rgba(134,105,255,.85);
-  --wb-card-title:#f7f7f9;
-  --wb-card-text:#c0c7d4;
-  --wb-card-note:#8e96a7;
-  --wb-card-btn-bg:#6940ff;
-  --wb-card-btn-border:#6940ff;
-  --wb-card-btn-color:#fff;
-  --wb-card-btn-hover:#542ede;
-  --wb-card-btn-hover-border:#542ede;
-  --wb-card-btn-shadow:rgba(105,64,255,.95);
-  --wb-card-btn-ring:#bcabfc;
   position:relative;
   margin-top:4rem;
   overflow:hidden;
   border:1px solid var(--wb-card-border);
   background:var(--wb-card-bg);
   color:#f7f7f9;
+}
+/* NamesLink variant — purple/lavender brand (nameslink.com) */
+.wb-affiliate--nameslink,
+.wb-affiliate{
+  --wb-card-border:rgba(105,64,255,.7);
+  --wb-card-bg:
+    radial-gradient(65% 140% at 100% 0%, rgba(44,86,255,.28) 0%, transparent 60%),
+    radial-gradient(85% 150% at 0% 100%, rgba(105,64,255,.55) 0%, transparent 68%),
+    linear-gradient(135deg,#2a1468 0%,#1a0f4a 42%,#110c2a 100%);
+  --wb-card-stripe:linear-gradient(90deg,#e0d7ff 8%,#8669ff 45%,#4ada67 88%);
+  --wb-card-eyebrow:#e0d7ff;
+  --wb-card-dot:linear-gradient(135deg,#e0d7ff,#8669ff 50%,#4ada67);
+  --wb-card-dot-shadow:rgba(134,105,255,.95);
+  --wb-card-title:#ffffff;
+  --wb-card-text:#d3ccf0;
+  --wb-card-note:#a9a3c2;
+  --wb-card-btn-bg:#6940ff;
+  --wb-card-btn-border:#6940ff;
+  --wb-card-btn-color:#fff;
+  --wb-card-btn-hover:#542ede;
+  --wb-card-btn-hover-border:#542ede;
+  --wb-card-btn-shadow:rgba(105,64,255,.95);
+  --wb-card-btn-ring:#e0d7ff;
 }
 .wb-affiliate + .wb-affiliate{margin-top:1.25rem;}
 .wb-affiliate::before{
@@ -1474,24 +1478,24 @@ to{height:var(--radix-accordion-content-height)}}
 
 /* Enzonic variant — electric lime on warm dark, from enzonic.com */
 .wb-affiliate--enzonic{
-  --wb-card-border:rgba(178,255,0,.38);
+  --wb-card-border:rgba(178,255,0,.55);
   --wb-card-bg:
-    radial-gradient(70% 150% at 100% 0%, rgba(250,204,21,.10) 0%, transparent 58%),
-    radial-gradient(80% 160% at 0% 100%, rgba(178,255,0,.16) 0%, transparent 65%),
-    linear-gradient(135deg,#1a2110 0%,#13170d 52%,#0c0e09 100%);
-  --wb-card-stripe:linear-gradient(90deg,#d9ff38 8%,#b2ff00 48%,#86c227 88%);
+    radial-gradient(60% 130% at 100% 0%, rgba(250,204,21,.18) 0%, transparent 58%),
+    radial-gradient(90% 160% at 0% 100%, rgba(178,255,0,.28) 0%, transparent 68%),
+    linear-gradient(135deg,#26320f 0%,#161d0b 50%,#0d0f0a 100%);
+  --wb-card-stripe:linear-gradient(90deg,#facc15 0%,#b2ff00 45%,#84cc16 100%);
   --wb-card-eyebrow:#b2ff00;
-  --wb-card-dot:linear-gradient(135deg,#d9ff38,#b2ff00 50%,#65a30d);
-  --wb-card-dot-shadow:rgba(178,255,0,.7);
+  --wb-card-dot:linear-gradient(135deg,#facc15,#b2ff00 55%,#65a30d);
+  --wb-card-dot-shadow:rgba(178,255,0,.85);
   --wb-card-title:#f6f8f2;
-  --wb-card-text:#cfd3c5;
-  --wb-card-note:#9c9a88;
+  --wb-card-text:#d6dcc5;
+  --wb-card-note:#a4a590;
   --wb-card-btn-bg:#b2ff00;
   --wb-card-btn-border:#b2ff00;
   --wb-card-btn-color:#0c0e09;
   --wb-card-btn-hover:#d9ff38;
   --wb-card-btn-hover-border:#d9ff38;
-  --wb-card-btn-shadow:rgba(178,255,0,.35);
+  --wb-card-btn-shadow:rgba(178,255,0,.45);
   --wb-card-btn-ring:#d9ff38;
 }
 .wb-affiliate--enzonic .wb-affiliate-cta{
@@ -1499,5 +1503,5 @@ to{height:var(--radix-accordion-content-height)}}
   box-shadow:0 12px 30px -14px var(--wb-card-btn-shadow);
 }
 .wb-affiliate--enzonic .wb-affiliate-cta:hover{
-  box-shadow:0 16px 34px -14px rgba(178,255,0,.5);
+  box-shadow:0 16px 34px -14px rgba(178,255,0,.55);
 }
