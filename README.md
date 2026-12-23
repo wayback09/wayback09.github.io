@@ -25,6 +25,12 @@ Pushing to `main` publishes it via GitHub Pages:
 - `css/styles.css` — all site styles
 - `favicon.svg` — site icon
 
+## Affiliate links
+
+- The Contact section includes a NamesLink affiliate card linking to
+  <https://tolt.link/wayback> (`rel="sponsored noopener noreferrer"`, disclosed
+  on-page). Styled with NamesLink's brand palette in `css/styles.css`.
+
 This site replaces the previous Next.js portfolio that lived in this repo
 (`wayback09.github.io`); that version is preserved in git history and can
 be restored from the commit before "Replace site with static portfolio".
